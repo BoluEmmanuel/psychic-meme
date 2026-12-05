@@ -78,3 +78,7 @@ igbo_dictionary = {
     "Horse": "Ịnyịnya",
     "Dog": "Nkịta"
 }
+
+#IGALA DICTIONARY
+#ENGLISH DICTIONARY
+
