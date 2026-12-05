@@ -52,3 +52,29 @@ ibibio_dictionary = {
        "Horse": "Ịnyịnya",
        "Dog": "Nkịta"
 }
+
+#IGBO DICTIONARY
+#ENGLISH DICTIONARY
+
+igbo_dictionary = {
+    "Father": "Nna",
+    "Mother": "Nne",
+    "Please": "Biko",
+    "Food": "Nri",
+    "House": "Ụlọ",
+    "Child": "Nwa",
+    "Friend": "Enyi",
+    "Love": "Ịhụnanya",
+    "Happiness": "Añụrị",
+    "Money": "Ego",
+    "Book": "Akwụkwọ",
+    "School": "Ụlọ akwụkwọ",
+    "Day": "Ụbọchị",
+    "Night": "Abalị",
+    "Name": "Aha",
+    "Beauty": "Mma",
+    "Peace": "Udo",
+    "God": "Chukwu",
+    "Horse": "Ịnyịnya",
+    "Dog": "Nkịta"
+}
