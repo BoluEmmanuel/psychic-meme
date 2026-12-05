@@ -5,27 +5,27 @@ from tkinter import ttk
 #ENGLISH DICTIONARY
 
 yoruba_dictionary = {
-    "Bàbá": "Father",
-    "Ìyá": "Mother",
-    "Omi": "Water",
-    "Oúnjẹ": "Food",
-    "Ilé": "House",
-    "Ọmọ": "Child",
-    "Ọ̀rẹ́": "Friend",
-    "Ìfẹ́": "Love",
-    "Ayọ̀": "Happiness",
-    "Owó": "Money",
-    "Ìwé": "Book",
-    "Ilé-ìwé": "School",
-    "Ọjọ́": "Day",
-    "Òru": "Night",
-    "Orúkọ": "Name",
-    "Ẹwà": "Beauty",
-    "Àlàáfíà": "Peace",
-    "Ọlọ́run": "God",
-    "Ẹṣin": "Horse",
-    "Ajá": "Dog"
-  )
+    "Father": "Bàbá",
+    "Mother": "Ìyá",
+    "Water": "Omi",
+    "Food": "Oúnjẹ",
+    "House": "Ilé",
+    "Child": "Ọmọ",
+    "Friend": "Ọ̀rẹ́",
+    "Love": "Ìfẹ́",
+    "Happiness": "Ayọ̀",
+    "Money": "Owó",
+    "Book": "Ìwé",
+    "School": "Ilé-ìwé",
+    "Day": "Ọjọ́",
+    "Night": "Òru",
+    "Name": "Orúkọ",
+    "Beauty": "Ẹwà",
+    "Peace": "Àlàáfíà",
+    "God": "Ọlọ́run",
+    "Horse": "Ẹṣin",
+    "Dog": "Ajá"
+}
 
 #IBIBIO DICTIONARY
 #ENGLISH DICTIONARY
