@@ -82,3 +82,26 @@ igbo_dictionary = {
 #IGALA DICTIONARY
 #ENGLISH DICTIONARY
 
+igala_dictionary = {
+                 "Father": "Atah",
+                 "Mother": "Iye",
+                 "Water": "Omi",
+                 "Food": "Ujenwu", 
+                 "House": "Unyi",
+                 "Child": "Oma",
+                 "Friend": "Onukwu",
+                 "Love": "Ufedo",
+                 "Happiness": "Edebo",
+                 "Money": "Oko",
+                 "Book": "Otakada",
+                 "School": "Unyi Ukoche",
+                 "Day": "Ojo",
+                 "Night": "Ane",
+                 "Name": "Odu",
+                 "Beauty": "Unyo",
+                 "Peace": "Uredo",
+                 "God": "Ojo",
+                 "Horse": "Anela",
+                 "Dog": "Abija"
+}
+
