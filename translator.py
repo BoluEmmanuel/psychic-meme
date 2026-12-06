@@ -262,7 +262,7 @@ word_entry.pack(pady=5)
 
 #TRANSLATION RESULT
 
-result title = tk.label(
+result_title = tk.label(
     window,
     text="Translated Word:",
     font=("Arial",12,"bold"),
@@ -307,7 +307,7 @@ clear_button = tk.Button(
     width=15
 )
 
-clear_button.pack(pady+5)
+clear_button.pack(pady=5)
 
 #RUN APPLICATION
 
