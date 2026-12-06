@@ -1,5 +1,6 @@
 import tkinter as tk
 from tkinter import ttk
+from tkinter import messagebox
 
 #YORUBA DICTIONARY
 #ENGLISH DICTIONARY
@@ -144,12 +145,10 @@ languages = {
 #TRANSLATION FUNCTION
 
 def translate_word():
+    
+word = word_entry.get().lower().strip()
 
-    word =
-word_entry.get().lower().strip()
-
-   selected_language =
-language_box.get()
+selected_language = language_box.get()
 
 if word == "":
     messagebox.showwarning(
@@ -165,8 +164,7 @@ if selected_language == "":
     )
     return
 
-  dictionary =
-language[selected_language]
+dictionary = languages[selected_language]
 
   if word in dictionary:
 
@@ -189,7 +187,7 @@ def clear_text():
     word_entry.delete(0,tk.END)
 
     result_label.config(
-        text="Translation appears here"
+        text="Translation appears here",
         fg="black"
     )
 
@@ -239,9 +237,9 @@ language_box = ttk.Combobox(
 language_box.pack(pady=5)
 
 #Default languages
-languages_box.set("Yoruba")'
+languages_box.set("Yoruba")
 
-#INPUT SECTION
+#INPUT SECTIONlanguage 
 
 Input_label = tk.label(
     window,
@@ -276,7 +274,7 @@ result_label = tk.Label(
     text="Translationappears here",
     font=("Arial",16,"bold"),
     bg="white",
-    fg="balck"
+    fg="balck",
     width=30,
     height=2
 )
