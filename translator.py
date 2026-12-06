@@ -134,7 +134,7 @@ hausa_dictionary = {
 #ALL LANGUAGES
 
 languages = {
-    "Yoruba": yorub_dictionary,
+    "Yoruba": yoruba_dictionary,
     "Ibibio": ibibio_dictionary,
     "Igbo": igbo_dictionary,
     "Igala": igala_dictionary,
