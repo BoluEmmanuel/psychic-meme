@@ -103,5 +103,30 @@ igala_dictionary = {
                  "God": "Ojo",
                  "Horse": "Anela",
                  "Dog": "Abija"
-}
+} 
 
+#HAUSA_DICTIONARY
+#ENGLISH_DICTIONARY
+
+hausa_dictionary = {
+    "Father": "Uba",
+    "Mother": "Uwa",
+    "Water": "Ruwa",
+    "Food": "Abinci",
+    "House": "Gida",
+    "Child": "Yaro",
+    "Friend": "Aboki",
+    "Love": "Soyayya",
+    "Happiness": "Farin ciki",
+    "Money": "Kudi",
+    "Book": "Littafi",
+    "School": "Makaranta",
+    "Day": "Rana",
+    "Night": "Dare",
+    "Name": "Suna",
+    "Beauty": "Kyau",
+    "Peace": "Zaman lafiya",
+    "God": "Allah",
+    "Horse": "Doki",
+    "Dog": "Kare"
+}
