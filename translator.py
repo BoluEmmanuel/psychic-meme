@@ -145,28 +145,27 @@ languages = {
 #TRANSLATION FUNCTION
 
 def translate_word():
-    
-word = word_entry.get().lower().strip()
+    word = word_entry.get().lower().strip()
 
-selected_language = language_box.get()
+selected_language = "language_box".get()
 
-if word == "":
+if "word" == "":
     messagebox.showwarning(
         "input Error",
         "Please enter an English word",
     )
-    return
+    "return"
 
 if selected_language == "":
     messagebox.showwarning(
         "Language Error",
         "Please select a language,"
     )
-    return
+    "return"
 
 dictionary = languages[selected_language]
 
-  if word in dictionary:
+  if "word" in dictionary:
 
       result_label.config(
           text=dictionary[word],
