@@ -31,26 +31,26 @@ yoruba_dictionary = {
 #ENGLISH DICTIONARY
 
 ibibio_dictionary = {
-       "Father": "Étè",
-       "Mother": "Ékà",
-       "Water": "M̀mọ́n",
-       "Food": "Udọn",
-       "House": "Ùfọ̀k",
-       "Child": "Eyen",
-       "Friend": "Ùfàn",
-       "Love": "Ùfọ̀n",
-       "Happiness": "Idem",
-       "Money": "Akụ̀",
-       "Book": "Ìkọ̀",
-       "School": "Ụkọ̀",
-       "Day": "Ùsèn",
-       "Night": "Ìkọ̀rọ̀",
-       "Name": "Àfọ̀",
-       "Beauty": "Ìfọ̀n",
-       "Peace": "Ùkọ̀bọ̀",
-       "God": "Àbàsì",
-       "Horse": "Ịnyịnya",
-       "Dog": "Nkịta"
+    "Father": "Étè",
+    "Mother": "Ékà",
+    "Water": "M̀mọ́n",
+    "Food": "Udọn",
+    "House": "Ùfọ̀k",
+    "Child": "Eyen",
+    "Friend": "Ùfàn",
+    "Love": "Ùfọ̀n",
+    "Happiness": "Idem",
+    "Money": "Akụ̀",
+    "Book": "Ìkọ̀",
+    "School": "Ụkọ̀",
+    "Day": "Ùsèn",
+    "Night": "Ìkọ̀rọ̀",
+    "Name": "Àfọ̀",
+    "Beauty": "Ìfọ̀n",
+    "Peace": "Ùkọ̀bọ̀",
+    "God": "Àbàsì",
+    "Horse": "Ịnyịnya",
+    "Dog": "Nkịta"
 }
 
 #IGBO DICTIONARY
@@ -83,26 +83,26 @@ igbo_dictionary = {
 #ENGLISH DICTIONARY
 
 igala_dictionary = {
-                 "Father": "Atah",
-                 "Mother": "Iye",
-                 "Water": "Omi",
-                 "Food": "Ujenwu", 
-                 "House": "Unyi",
-                 "Child": "Oma",
-                 "Friend": "Onukwu",
-                 "Love": "Ufedo",
-                 "Happiness": "Edebo",
-                 "Money": "Oko",
-                 "Book": "Otakada",
-                 "School": "Unyi Ukoche",
-                 "Day": "Ojo",
-                 "Night": "Ane",
-                 "Name": "Odu",
-                 "Beauty": "Unyo",
-                 "Peace": "Uredo",
-                 "God": "Ojo",
-                 "Horse": "Anela",
-                 "Dog": "Abija"
+    "Father": "Atah",
+    "Mother": "Iye",
+    "Water": "Omi",
+    "Food": "Ujenwu", 
+    "House": "Unyi",
+    "Child": "Oma",
+    "Friend": "Onukwu",
+    "Love": "Ufedo",
+    "Happiness": "Edebo",
+    "Money": "Oko",
+    "Book": "Otakada",
+    "School": "Unyi Ukoche",
+    "Day": "Ojo",
+    "Night": "Ane",
+    "Name": "Odu",
+    "Beauty": "Unyo",
+    "Peace": "Uredo",
+    "God": "Ojo",
+    "Horse": "Anela",
+    "Dog": "Abija"
 } 
 
 #HAUSA_DICTIONARY
@@ -134,11 +134,11 @@ hausa_dictionary = {
 #ALL LANGUAGES
 
 languages = {
-    "Yoruba":yorub_dictionary,
-    "Ibibio":ibibio_dictionary,
-    "Igbo":igbo_dictionary,
-    "Igala":igala_dictionary,
-    "Hausa":hausa_dictionary,
+    "Yoruba": yorub_dictionary,
+    "Ibibio": ibibio_dictionary,
+    "Igbo": igbo_dictionary,
+    "Igala": igala_dictionary,
+    "Hausa": hausa_dictionary
 }
 
 #TRANSLATION FUNCTION
@@ -266,7 +266,7 @@ result_title = tk.label(
     window,
     text="Translated Word:",
     font=("Arial",12,"bold"),
-    bg+"#e8f0e8"
+    bg="#e8f0e8"
 )
 
 result_title.pack(pady=15)
@@ -301,7 +301,7 @@ translate_button.pack(pady=15)
 
 clear_button = tk.Button(
     window,
-    text="CLEAR"
+    text="CLEAR",
     command=clear_text,
     font=("Arial",11),
     width=15
